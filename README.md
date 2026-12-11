@@ -28,33 +28,53 @@ Create a directory named "my-folder"
 
 Remove the directory "my-folder"
 
+<img width="780" height="326" alt="image" src="https://github.com/user-attachments/assets/52468451-8bf7-4b67-b675-dd7f8e8eb856" />
+
+
 ## COMMAND AND OUTPUT
 
+<img width="577" height="232" alt="image" src="https://github.com/user-attachments/assets/64f44f1a-ba21-42aa-90d4-31534bfdca89" />
 
 Create the file Rose.txt
 
 ## COMMAND AND OUTPUT
+
+<img width="732" height="113" alt="image" src="https://github.com/user-attachments/assets/33bbcf0c-0290-4748-a5ed-ef14cd124a3c" />
 
 
 Create the file hello.txt using echo and redirection
 
 ## COMMAND AND OUTPUT
 
+<img width="715" height="75" alt="image" src="https://github.com/user-attachments/assets/ecb9fab3-2d33-44b2-a2a3-94f59663492e" />
+
+
 Copy the file hello.txt into the file hello1.txt
 
 ## COMMAND AND OUTPUT
+
+<img width="587" height="41" alt="image" src="https://github.com/user-attachments/assets/fefb38d3-6d9b-4a30-819a-7dedd3813b5b" />
+
 
 Remove the file hello1.txt
 
 ## COMMAND AND OUTPUT
 
+<img width="526" height="175" alt="image" src="https://github.com/user-attachments/assets/48fec53c-f420-4d94-8ea5-8f0424b999e3" />
+
+
 List out the file hello1.txt in the current directory
 
 ## COMMAND AND OUTPUT
 
+<img width="705" height="747" alt="image" src="https://github.com/user-attachments/assets/f85d9b85-7f61-4bfa-92e4-5bc8e4f4eed9" />
+
+
 List out all the associated file extensions 
 
 ## COMMAND AND OUTPUT
+
+<img width="607" height="286" alt="image" src="https://github.com/user-attachments/assets/6d91a3cd-d46b-4439-bcff-35b759952fb4" />
 
 
 Compare the file hello.txt and rose.txt
