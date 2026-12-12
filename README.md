@@ -90,6 +90,7 @@ Create a batch file named on the desktop. The batch file need to have a variable
 
 ## OUTPUT
 
+<img width="423" height="100" alt="image" src="https://github.com/user-attachments/assets/efeca1cd-510b-4b1d-b6a6-d891d7871d19" />
 
 
 Create a batch file  on the desktop that checks whether a user-input number is odd or not. The script should:
@@ -104,6 +105,7 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 
 ## OUTPUT
 
+<img width="621" height="306" alt="image" src="https://github.com/user-attachments/assets/59321511-0c16-4ccb-9b8c-0ca875a732e4" />
 
 
 
@@ -114,6 +116,7 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 ## OUTPUT
 
+<img width="385" height="177" alt="image" src="https://github.com/user-attachments/assets/cc93d7ed-2e73-4b4e-b5f3-631a708683cc" />
 
 
 
@@ -127,6 +130,8 @@ Expected Output (if the file exists):
 
 ## OUTPUT
 
+<img width="658" height="237" alt="image" src="https://github.com/user-attachments/assets/b773df65-5b60-45d7-8da4-1d77b8884f58" />
+
 
 Write a batch script that displays a simple menu with three options:
 Say Hello – Displays the message Hello, World!
@@ -137,6 +142,7 @@ The script should repeatedly display the menu until the user chooses to exit. Us
 
 ## OUTPUT
 
+<img width="431" height="422" alt="image" src="https://github.com/user-attachments/assets/e46d442f-4e31-4513-ac7e-bc9cf49f3ff5" />
 
 
 # RESULT:
